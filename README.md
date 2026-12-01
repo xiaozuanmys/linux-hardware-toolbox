@@ -58,9 +58,10 @@ python3 -m venv .venv
 .venv/bin/python -m toolbox.cli info         # CLI
 ```
 
-Desktop icon (optional): edit the placeholder path in `tools/linux-toolbox.sh`,
-then copy `tools/linux-toolbox.desktop` to `~/.local/share/applications/` (or
-`~/桌面` on Chinese locales) and allow launching.
+Desktop icon (optional): point `Exec=` in `tools/linux-toolbox.desktop` at your
+actual `.../tools/linux-toolbox.sh`, then copy the `.desktop` file to
+`~/.local/share/applications/` (or `~/桌面` on Chinese locales) and allow launching.
+The launcher script itself needs no editing — it finds its own directory.
 
 ## Burn-in safety
 
@@ -126,9 +127,10 @@ MIT — see [LICENSE](LICENSE).
 
 ### 安装运行
 
-与上文 Install & run 相同；桌面图标：改 `tools/linux-toolbox.sh` 里的占位路径，
-把 `tools/linux-toolbox.desktop` 拷到 `~/.local/share/applications/`（中文系统为
-`~/桌面`）并允许启动。
+与上文 Install & run 相同；桌面图标：把 `tools/linux-toolbox.desktop` 里的
+`Exec=` 改成你的 `.../tools/linux-toolbox.sh` 实际路径，再把该 `.desktop` 文件拷到
+`~/.local/share/applications/`（中文系统为 `~/桌面`）并允许启动。启动脚本本身
+自动定位自身目录，无需修改。
 
 ### 烤机安全
 
