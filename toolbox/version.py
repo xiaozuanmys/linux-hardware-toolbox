@@ -13,7 +13,7 @@ TAGLINE = "硬件检测 · 基准测试 · 压力测试 · 工具依赖，一页
 # ------------------------------------------------------------------ 署名与链接
 # 关于页只读这三行；改名/换仓库只动这里。
 REPO_URL = "https://github.com/xiaozuanmys/linux-hardware-toolbox"
-REPO_PLACEHOLDER = True             # 仓库创建前的占位地址：关于页不显示为可点击链接，创建后改为 False
+REPO_PLACEHOLDER = False            # 仓库已创建（2026-12-01 上线 github.com/xiaozuanmys/linux-hardware-toolbox），关于页显示为可点击链接
 BILI_NAME = "一只小钻"               # 钻的 B 站昵称（关于页显示 + 点击跳主页）
 BILI_URL = "https://space.bilibili.com/15674763"
 

@@ -7,7 +7,7 @@ live curves and thermal guard, benchmarks, and tool-dependency detection — in 
 native Qt window, with a CLI twin. Pure local: no network access, no telemetry, no
 root requirement for read-only inspection.
 
-![v0.3.0 · Wayland/X11 · amd64/arm64]
+Built for Linux desktops (Wayland or X11). No cloud, no account, no telemetry.
 
 ## Highlights
 
