@@ -63,6 +63,33 @@ actual `.../tools/linux-toolbox.sh`, then copy the `.desktop` file to
 `~/.local/share/applications/` (or `~/桌面` on Chinese locales) and allow launching.
 The launcher script itself needs no editing — it finds its own directory.
 
+## Packaging & unattended install
+
+Build a `.deb` (needs `dpkg-deb` ≥ 1.20, no debhelper):
+
+```bash
+bash tools/mk_deb.sh                      # → /tmp/linux-hardware-toolbox_<version>_all.deb
+scp /tmp/linux-hardware-toolbox_0.3.0_all.deb user@host:/tmp/
+ssh user@host 'sudo dpkg -i /tmp/linux-hardware-toolbox_0.3.0_all.deb'
+```
+
+The deb installs to `/opt/linux-hardware-toolbox`, provides the
+`linux-hardware-toolbox` command and an application-menu entry; the Python venv
+is created per-user on first launch and self-heals if a previous attempt was
+interrupted.
+
+For headless/SSH provisioning use `tools/install.sh` instead:
+
+```bash
+bash tools/install.sh                     # user-level: ~/.local/share + app menu entry
+bash tools/install.sh --system --pin      # /opt + /usr/bin + pin to GNOME dash (one-shot over SSH)
+# --desktop additionally drops a launcher on the desktop and marks it trusted
+```
+
+`--system` run from a root SSH session auto-detects the desktop user
+(`$SUDO_USER`, or `--user NAME`) so the menu entry, dash pin and desktop icon
+land in the right account.
+
 ## Burn-in safety
 
 Stress testing can legitimately push your hardware to its limits; a compute card
@@ -131,6 +158,14 @@ MIT — see [LICENSE](LICENSE).
 `Exec=` 改成你的 `.../tools/linux-toolbox.sh` 实际路径，再把该 `.desktop` 文件拷到
 `~/.local/share/applications/`（中文系统为 `~/桌面`）并允许启动。启动脚本本身
 自动定位自身目录，无需修改。
+
+### 打包与无人值守安装
+
+`bash tools/mk_deb.sh` 直接产出 `.deb`（只需 dpkg-deb ≥ 1.20，不需要 debhelper）；
+安装到 `/opt`，提供 `linux-hardware-toolbox` 命令与应用菜单入口，venv 按用户
+首启自建、上次被打断也能自愈续装。SSH 远程一条龙用
+`bash tools/install.sh --system --pin`（自动识别桌面用户，`--desktop` 可再往
+桌面放图标并标记可信，免右键“允许启动”）。
 
 ### 烤机安全
 
