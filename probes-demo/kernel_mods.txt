@@ -1,0 +1,25 @@
+Module                  Size  Used by
+nf_conntrack_netlink    57344  0
+xt_nat                 12288  1
+xt_tcpudp              16384  0
+veth                   45056  0
+xt_conntrack           12288  1
+xt_MASQUERADE          16384  1
+bridge                421888  0
+stp                    12288  1 bridge
+llc                    16384  2 bridge,stp
+xfrm_user              65536  1
+xfrm_algo              16384  1 xfrm_user
+xt_set                 20480  0
+ip_set                 61440  1 xt_set
+nft_chain_nat          12288  5
+nf_nat                 61440  3 xt_nat,nft_chain_nat,xt_MASQUERADE
+nf_conntrack          196608  5 xt_conntrack,nf_nat,xt_nat,nf_conntrack_netlink,xt_MASQUERADE
+nf_defrag_ipv6         24576  1 nf_conntrack
+nf_defrag_ipv4         12288  1 nf_conntrack
+xt_addrtype            12288  4
+nft_compat             20480  7
+nf_tables             389120  82 nft_compat,nft_chain_nat
+vxlan                 151552  0
+ip6_udp_tunnel         16384  1 vxlan
+udp_tunnel             32768  1 vxlan

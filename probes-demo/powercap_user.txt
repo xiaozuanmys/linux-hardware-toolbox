@@ -1,0 +1,4 @@
+intel-rapl
+intel-rapl:0
+intel-rapl name= energy_uj=PERM_DENIED
+intel-rapl:0 name=package-0 energy_uj=PERM_DENIED

@@ -1,0 +1,4 @@
+Filesystem     Type      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p2 ext4      916G  538G  332G  62% /
+efivarfs       efivarfs  256K  156K   96K  62% /sys/firmware/efi/efivars
+/dev/nvme0n1p1 vfat      1.1G  6.2M  1.1G   1% /boot/efi

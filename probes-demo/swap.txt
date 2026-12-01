@@ -1,0 +1,4 @@
+NAME      TYPE SIZE USED PRIO
+/swap.img file  20G 320K   -1
+Filename				Type		Size		Used		Priority
+/swap.img                               file		20971516	320		-1

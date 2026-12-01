@@ -1,0 +1,4 @@
+nvme-cli missing
+bash: 行 9: nvme: 未找到命令
+##### /dev/nvme0n1
+bash: 行 9: nvme: 未找到命令

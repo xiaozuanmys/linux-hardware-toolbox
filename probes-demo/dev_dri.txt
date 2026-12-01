@@ -1,0 +1,9 @@
+total 0
+drwxr-xr-x  2 root root        160 Nov 28 18:16 by-path
+crw-rw----+ 1 root video  226,   0 Nov 28 18:16 card0
+crw-rw----+ 1 root video  226,   1 Nov 28 18:16 card1
+crw-rw----+ 1 root video  226,   2 Nov 28 18:16 card2
+crw-rw----+ 1 root render 226, 128 Nov 28 18:16 renderD128
+crw-rw----+ 1 root render 226, 129 Nov 28 18:16 renderD129
+crw-rw----+ 1 root render 226, 130 Nov 28 18:16 renderD130
+crw-rw---- 1 root render 234, 0 Nov 28 18:16 /dev/kfd

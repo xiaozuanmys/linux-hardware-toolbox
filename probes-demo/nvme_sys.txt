@@ -1,0 +1,1 @@
+[ nvme0 ] model=KIOXIA-EXCERIA PLUS G4 SSD  fw= serial=DEMO02DF0761

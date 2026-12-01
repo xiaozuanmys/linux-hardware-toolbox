@@ -1,0 +1,6 @@
+card0-Writeback-1 status=unknown enabled=disabled modes=[]
+card1-Writeback-2 status=unknown enabled=disabled modes=[]
+card2-DP-1 status=disconnected enabled=disabled modes=[]
+card2-DP-2 status=disconnected enabled=disabled modes=[]
+card2-DP-3 status=connected enabled=enabled modes=[1920x1080 4096x2160 4096x2160 4096x2160 4096x2160 3840x2160 ]
+card2-DP-4 status=disconnected enabled=disabled modes=[]

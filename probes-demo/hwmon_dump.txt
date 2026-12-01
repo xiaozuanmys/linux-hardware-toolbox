@@ -1,0 +1,127 @@
+### hwmon0 name=nvme dev=/sys/devices/pci0000:00/0000:00:01.1/0000:02:00.0/nvme/nvme0
+  temp1_input=27850
+  temp2_input=27850
+  temp1_max=82850
+  temp2_max=65261850
+  temp1_crit=84850
+
+### hwmon1 name=coretemp dev=/sys/devices/platform/coretemp.0
+  temp10_input=34000
+  temp11_input=33000
+  temp12_input=33000
+  temp13_input=34000
+  temp14_input=34000
+  temp15_input=33000
+  temp16_input=35000
+  temp17_input=34000
+  temp1_input=40000
+  temp2_input=35000
+  temp3_input=33000
+  temp4_input=34000
+  temp5_input=33000
+  temp6_input=32000
+  temp7_input=32000
+  temp8_input=31000
+  temp9_input=33000
+  temp10_max=83000
+  temp11_max=83000
+  temp12_max=83000
+  temp13_max=83000
+  temp14_max=83000
+  temp15_max=83000
+  temp16_max=83000
+  temp17_max=83000
+  temp1_max=83000
+  temp2_max=83000
+  temp3_max=83000
+  temp4_max=83000
+  temp5_max=83000
+  temp6_max=83000
+  temp7_max=83000
+  temp8_max=83000
+  temp9_max=83000
+  temp10_crit=101000
+  temp11_crit=101000
+  temp12_crit=101000
+  temp13_crit=101000
+  temp14_crit=101000
+  temp15_crit=101000
+  temp16_crit=101000
+  temp17_crit=101000
+  temp1_crit=101000
+  temp2_crit=101000
+  temp3_crit=101000
+  temp4_crit=101000
+  temp5_crit=101000
+  temp6_crit=101000
+  temp7_crit=101000
+  temp8_crit=101000
+  temp9_crit=101000
+
+### hwmon2 name=nct6779 dev=/sys/devices/platform/nct6775.2592
+  temp10_input=0
+  temp11_input=0
+  temp12_input=0
+  temp1_input=120000
+  temp2_input=29500
+  temp3_input=26500
+  temp4_input=114000
+  temp5_input=113000
+  temp6_input=38000
+  temp7_input=40000
+  temp8_input=0
+  temp9_input=0
+  temp1_max=0
+  temp2_max=80000
+  in0_input=1792
+  in10_input=144
+  in11_input=120
+  in12_input=1552
+  in13_input=1000
+  in14_input=144
+  in1_input=0
+  in2_input=3328
+  in3_input=3328
+  in4_input=0
+  in5_input=0
+  in6_input=984
+  in7_input=3328
+  in8_input=3248
+  in9_input=1064
+  fan1_input=1277
+  fan2_input=0
+  fan3_input=0
+  fan4_input=0
+  fan5_input=0
+  pwm1=76
+
+### hwmon3 name=amdgpu dev=/sys/devices/pci0000:00/0000:00:02.0/0000:03:00.0/0000:04:00.0/0000:05:00.0
+  temp1_input=34000
+  temp2_input=37000
+  temp3_input=40000
+  temp1_crit=100000
+  temp2_crit=100000
+  temp3_crit=98000
+  power1_cap_max=300000000
+  power1_cap=200000000
+  in0_input=6
+
+### hwmon4 name=amdgpu dev=/sys/devices/pci0000:00/0000:00:03.0/0000:06:00.0/0000:07:00.0/0000:08:00.0
+  temp1_input=38000
+  temp2_input=44000
+  temp3_input=48000
+  temp1_crit=100000
+  temp2_crit=100000
+  temp3_crit=98000
+  power1_cap_max=300000000
+  power1_cap=200000000
+  in0_input=6
+
+### hwmon5 name=amdgpu dev=/sys/devices/pci0000:00/0000:00:1c.1/0000:0a:00.0
+  temp1_input=44000
+  temp1_crit=104000
+  power1_cap_max=35000000
+  power1_cap=35000000
+  in0_input=993
+  fan1_input=2808
+  pwm1=62

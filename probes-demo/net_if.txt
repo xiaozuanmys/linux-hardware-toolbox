@@ -1,0 +1,7 @@
+docker0
+enp11s0
+lo
+veth3b538e4
+docker0 speed=10000 mac=02:22:d4:dd:78:25
+enp11s0 speed=1000 mac=02:f3:fa:65:82:32
+veth3b538e4 speed=10000 mac=02:8d:68:2c:af:8a

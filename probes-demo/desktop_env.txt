@@ -1,0 +1,8 @@
+DISPLAY=[] WAYLAND=[] XDG=[tty]
+demo     seat0        Nov 28 18:16 (login screen)
+demo     tty2         Nov 28 18:16 (tty2)
+SESSION  UID USER SEAT  TTY  STATE  IDLE SINCE
+     18 1000 demo -     -    active no   -
+      2 1000 demo seat0 tty2 active no   -
+
+2 sessions listed.

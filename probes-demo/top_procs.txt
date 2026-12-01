@@ -1,0 +1,12 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root        2901  844 74.0 199364784 121948100 ? Sl   18:16 677:53 /opt/demoapp/engine/demoapp --serve --pack /data/DemoApp-data/packs/demo-pack --native /data/DemoApp-data/models/q6/DemoModel-LLM-UD-Q6_K_XL-00001-of-00006.gguf --expert-profile /opt/demoapp/terminal/data/expert-profile.bin --expert-cache auto --prefill auto --spec 4 --spec-min-p 0.5 --mtp /data/DemoApp-data/mtp/rt --max-context 262144 --kv int8 --kv-resident 20480 --pipeline-windows 2 --vision --conversation-cache-mib 8192 --layer-split auto
+root        2850 19.8  0.7 1412336 1204264 ?     S    18:16  15:55 /opt/demoapp/engine/demoapp-vision --mmproj /data/DemoApp-data/models/mmproj-DemoModel-LLM-BF16.gguf --model /data/DemoApp-data/models/q6/DemoModel-LLM-UD-Q6_K_XL-00001-of-00006.gguf --threads 16 --max-tokens 1024 --min-tokens 1024
+demo        4570 14.1  0.0 1995964 56844 ?       Sl   18:16  11:18 missioncenter-magpie --addr ipc:///tmp/magpie_94889s5y.ipc
+demo       27990 10.8  0.0  10224  3740 ?        Ss   19:37   0:00 bash -s
+demo        4212  8.7  0.1 4493076 253872 ?      Sl   18:16   6:59 /snap/mission-center/18/usr/bin/missioncenter
+root        2715  2.4  0.1 1298364 234100 ?      Ssl  18:16   1:57 /opt/demoapp/terminal/python/bin/python3.12 /opt/demoapp/terminal/demoapp.py serve --profile /opt/demoapp/q6.json --host 192.0.2.10
+demo       27989  0.9  0.0  15348  7244 ?        S    19:37   0:00 sshd: demo@notty
+root       27941  0.9  0.0  15188 10572 ?        Ss   19:37   0:00 sshd: demo [priv]
+message+    1034  0.7  0.0  12604  7724 ?        Ss   18:16   0:36 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+demo        3544  0.7  0.3 276175888 527348 ?    Sl   18:16   0:34 /opt/v2rayN/v2rayN
+demo        3219  0.4  0.1 6739796 309184 ?      Ssl  18:16   0:20 /usr/bin/gnome-shell

@@ -1,0 +1,2 @@
+intel-rapl name= energy_uj= max_energy= dev=
+intel-rapl:0 name=package-0 energy_uj=43335221397 max_energy=262143328850 dev=

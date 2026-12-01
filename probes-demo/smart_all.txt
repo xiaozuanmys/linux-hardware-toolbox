@@ -1,0 +1,2 @@
+##### DISK /dev/nvme0n1
+bash: 行 8: smartctl: 未找到命令

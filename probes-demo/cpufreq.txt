@@ -1,0 +1,13 @@
+affected_cpus: 0 
+cpuinfo_avg_freq: 1197347 
+cpuinfo_max_freq: 3400000 
+cpuinfo_min_freq: 1200000 
+cpuinfo_transition_latency: 20000 
+related_cpus: 0 
+scaling_available_governors: conservative ondemand userspace powersave performance schedutil  
+scaling_cur_freq: 1197316 
+scaling_driver: intel_cpufreq 
+scaling_governor: schedutil 
+scaling_max_freq: 3400000 
+scaling_min_freq: 1200000 
+scaling_setspeed: <unsupported>

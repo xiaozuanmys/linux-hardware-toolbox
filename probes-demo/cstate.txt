@@ -1,0 +1,5 @@
+POLL lat=0
+C1 lat=2
+C1E lat=10
+C3 lat=33
+C6 lat=133

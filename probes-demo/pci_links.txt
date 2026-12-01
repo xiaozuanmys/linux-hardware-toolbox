@@ -1,0 +1,24 @@
+0000:00:00.0|Host bridge: Intel Corporation Xeon E7 v3/Xeon E5 v3/Core i7|cur=Unknown x0|max=5.0 GT/s PCIe x4|drv=
+0000:00:01.0|PCI bridge: Intel Corporation Xeon E7 v3/Xeon E5 v3/Core i7 |cur=2.5 GT/s PCIe x0|max=8.0 GT/s PCIe x4|drv=pcieport
+0000:00:01.1|PCI bridge: Intel Corporation Xeon E7 v3/Xeon E5 v3/Core i7 |cur=8.0 GT/s PCIe x4|max=8.0 GT/s PCIe x4|drv=pcieport
+0000:00:02.0|PCI bridge: Intel Corporation Xeon E7 v3/Xeon E5 v3/Core i7 |cur=8.0 GT/s PCIe x16|max=8.0 GT/s PCIe x16|drv=pcieport
+0000:00:03.0|PCI bridge: Intel Corporation Xeon E7 v3/Xeon E5 v3/Core i7 |cur=8.0 GT/s PCIe x16|max=8.0 GT/s PCIe x16|drv=pcieport
+0000:00:05.0|System peripheral: Intel Corporation Xeon E7 v3/Xeon E5 v3/C|cur=Unknown x0|max=Unknown x255|drv=
+0000:00:05.1|System peripheral: Intel Corporation Xeon E7 v3/Xeon E5 v3/C|cur=Unknown x0|max=Unknown x255|drv=
+0000:00:05.2|System peripheral: Intel Corporation Xeon E7 v3/Xeon E5 v3/C|cur=Unknown x0|max=Unknown x255|drv=
+0000:00:05.4|PIC: Intel Corporation Xeon E7 v3/Xeon E5 v3/Core i7 I/O API|cur=Unknown x0|max=Unknown x255|drv=
+0000:00:11.0|Unassigned class [ff00]: Intel Corporation C610/X99 series c|cur=Unknown x0|max=Unknown x255|drv=
+0000:00:1b.0|Audio device: Intel Corporation C610/X99 series chipset HD A|cur=Unknown x0|max=Unknown x255|drv=snd_hda_intel
+0000:00:1c.0|PCI bridge: Intel Corporation C610/X99 series chipset PCI Ex|cur=2.5 GT/s PCIe x0|max=5.0 GT/s PCIe x1|drv=pcieport
+0000:00:1c.1|PCI bridge: Intel Corporation C610/X99 series chipset PCI Ex|cur=5.0 GT/s PCIe x1|max=5.0 GT/s PCIe x1|drv=pcieport
+0000:00:1c.2|PCI bridge: Intel Corporation C610/X99 series chipset PCI Ex|cur=2.5 GT/s PCIe x1|max=5.0 GT/s PCIe x1|drv=pcieport
+0000:02:00.0|Non-Volatile memory controller: KIOXIA Corporation Device 00|cur=8.0 GT/s PCIe x4|max=32.0 GT/s PCIe x4|drv=nvme
+0000:03:00.0|PCI bridge: Advanced Micro Devices, Inc. [AMD/ATI] Navi 10 X|cur=8.0 GT/s PCIe x16|max=16.0 GT/s PCIe x16|drv=pcieport
+0000:04:00.0|PCI bridge: Advanced Micro Devices, Inc. [AMD/ATI] Navi 10 X|cur=16.0 GT/s PCIe x16|max=16.0 GT/s PCIe x16|drv=pcieport
+0000:05:00.0|Display controller: Advanced Micro Devices, Inc. [AMD/ATI] N|cur=16.0 GT/s PCIe x16|max=16.0 GT/s PCIe x16|drv=amdgpu
+0000:06:00.0|PCI bridge: Advanced Micro Devices, Inc. [AMD/ATI] Navi 10 X|cur=8.0 GT/s PCIe x16|max=16.0 GT/s PCIe x16|drv=pcieport
+0000:07:00.0|PCI bridge: Advanced Micro Devices, Inc. [AMD/ATI] Navi 10 X|cur=16.0 GT/s PCIe x16|max=16.0 GT/s PCIe x16|drv=pcieport
+0000:08:00.0|Display controller: Advanced Micro Devices, Inc. [AMD/ATI] N|cur=16.0 GT/s PCIe x16|max=16.0 GT/s PCIe x16|drv=amdgpu
+0000:0a:00.0|VGA compatible controller: Advanced Micro Devices, Inc. [AMD|cur=5.0 GT/s PCIe x1|max=8.0 GT/s PCIe x16|drv=amdgpu
+0000:0a:00.1|Audio device: Advanced Micro Devices, Inc. [AMD/ATI] Tobago |cur=5.0 GT/s PCIe x1|max=8.0 GT/s PCIe x16|drv=snd_hda_intel
+0000:0b:00.0|Ethernet controller: Realtek Semiconductor Co., Ltd. RTL8111|cur=2.5 GT/s PCIe x1|max=2.5 GT/s PCIe x1|drv=r8169
