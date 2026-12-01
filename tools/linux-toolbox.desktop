@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Linux 硬件工具箱
+Comment=硬件信息 / 跑分 / 烤机曲线（仿图吧工具箱）
+Exec=/opt/linux-toolbox/tools/linux-toolbox.sh
+Icon=utilities-system-monitor
+Categories=System;Monitor;
+Terminal=false
